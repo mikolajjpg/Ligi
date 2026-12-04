@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Ligi.Core/Ligi.Core.csproj" />
+  <Project Path="Ligi.Runner/Ligi.Runner.csproj" />
+</Solution>
